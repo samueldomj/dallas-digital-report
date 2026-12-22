@@ -8,6 +8,7 @@ if git rev-parse -q --verify "refs/tags/$version" >/dev/null; then echo "La vers
 
 npm run build
 cp dist/index.html entrega/reporte-dallas-nov-dic-2026.html
+cp dist/index.html docs/index.html # GitHub Pages
 python3 scripts/pdf_ligero.py
 
 git add -A

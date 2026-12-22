@@ -18,6 +18,8 @@ PDF ligero para enviar: `npm run build && python3 scripts/pdf_ligero.py` (requie
 
 ## Ver la presentación
 
+**En línea:** https://samueldomj.github.io/dallas-digital-report/
+
 En [Releases](../../releases) está cada versión: descarga el `.html` y ábrelo en el navegador (necesita internet), o el PDF en español o inglés.
 
 ## Publicar una versión nueva
