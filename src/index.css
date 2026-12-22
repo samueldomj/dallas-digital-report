@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-bg: #08090A; --color-bg2: #101113; --color-surface: #17181B; --color-line: #27292D;
+  --color-ink: #F5F5F7; --color-sub: #A1A1AA; --color-pos: #4ADE80; --color-neg: #F87171;
+  --color-youtube: #FF4545; --color-accent: #8B9DFF;
+}
+html, body { margin: 0; background: #08090A; color: #F5F5F7; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+.tabular { font-variant-numeric: tabular-nums; }
+.slide { width: 1920px; height: 1080px; padding: 80px 120px 104px; box-sizing: border-box; position: relative; overflow: hidden; background: #08090A; display: flex; flex-direction: column; }
+.g12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 32px; }
+/* Pantallas angostas: una sola columna, desplazamiento vertical */
+.compact .slide { width: 760px; height: auto; min-height: 100px; padding: 56px 40px 120px; }
+.compact .slide .g12, .compact .slide .stack { display: flex; flex-direction: column; }
+.compact .slide header.stack { align-items: flex-start; }
+.compact .slide .g12 > div { gap: 28px; }
+.compact .slide h1 { font-size: 72px; } .compact .slide h2 { font-size: 48px; }
+.compact .slide .full { position: static; width: 100%; height: 320px; margin-bottom: 32px; }
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  html, body { width: 1920px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .no-print { display: none !important; }
+  .slide { break-after: page; break-inside: avoid; }
+  .slide:last-of-type { break-after: auto; }
+}

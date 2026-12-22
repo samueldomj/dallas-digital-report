@@ -1,0 +1,5 @@
+node_modules/
+dist/
+entrega/codigo-fuente.zip
+.DS_Store
+.env
