@@ -26,5 +26,3 @@ En [Releases](../../releases) está cada versión: descarga el `.html` y ábrelo
 
 Compila, genera los PDF, guarda los cambios, crea la etiqueta y publica la versión en Releases.
 Requiere macOS con Google Chrome, Python con Pillow y GitHub CLI (`gh auth login`).
-
-> Repositorio privado: contiene cifras internas de los negocios.
